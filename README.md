@@ -1,6 +1,6 @@
 ### Hi, I'm Jake 👋
 
-CS student at the University of Kentucky, currently building as a SWE intern at Hudl <img src="https://www.hudl.com/favicon.ico" width="16" height="16" />
+CS student at the University of Kentucky and incoming SWE at Hudl <img src="https://www.hudl.com/favicon.ico" width="16" height="16" />
 
 - 🔭 Working on an a few mobile projects on the side
 - 🌱 Learning React Native, Next.js, and neural networks
