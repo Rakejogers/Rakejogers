@@ -3,7 +3,7 @@
 CS student at the University of Kentucky and incoming SWE at Hudl <img src="https://www.hudl.com/favicon.ico" width="16" height="16" />
 
 - 🔭 Working on an a few mobile projects on the side
-- 🌱 Learning React Native, Next.js, and neural networks
+- 🌱 Learning React Native, Swift, and neural networks
 - 💬 Ask me about Next.js, React, Python, or C++
 
 <a href="https://www.linkedin.com/in/jake-rogers-engineer">
